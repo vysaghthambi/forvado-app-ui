@@ -1,0 +1,27 @@
+@use '@/theme/variables';
+
+.page {
+  max-width: 640px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.title {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 20px !important;
+  font-weight: 700 !important;
+  color: var(--text);
+}
+
+.subtitle {
+  font-size: 13px !important;
+  color: var(--muted-clr);
+}

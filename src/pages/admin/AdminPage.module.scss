@@ -1,0 +1,75 @@
+@use '@/theme/variables';
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.headTitle {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text);
+  margin: 0;
+}
+
+.headSub {
+  font-size: 12px;
+  color: var(--muted-clr);
+  margin-top: 3px;
+}
+
+.kpiGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 12px;
+}
+
+.kpiCard {
+  position: relative;
+  overflow: hidden;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--r2);
+  padding: 16px;
+  transition: var(--tr);
+
+  &:hover {
+    border-color: var(--border2);
+    transform: translateY(-1px);
+  }
+}
+
+.kpiStrip {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+}
+
+.kpiLabel {
+  font-size: 10px;
+  font-weight: 500;
+  color: var(--muted-clr);
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+  margin-bottom: 8px;
+}
+
+.kpiValue {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--text);
+}
+
+.kpiSub {
+  font-size: 11px;
+  color: var(--muted-clr);
+  margin-top: 6px;
+}

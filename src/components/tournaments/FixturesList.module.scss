@@ -1,0 +1,198 @@
+@use '@/theme/variables';
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.dateLabel {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--muted-clr);
+  font-family: 'Rajdhani', sans-serif;
+  margin-bottom: 8px;
+  padding-left: 2px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 36px 20px;
+  text-align: center;
+  color: var(--text2);
+  font-size: 12px;
+}
+
+.item {
+  position: relative;
+  border-bottom: 1px solid rgba(35, 38, 56, 0.5);
+
+  &:last-child {
+    border-bottom: none;
+  }
+}
+
+.itemLink {
+  display: block;
+  text-decoration: none;
+  padding: 12px 15px;
+  transition: background 0.15s;
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.025);
+  }
+}
+
+.withEdit {
+  padding-right: 46px;
+}
+
+.metaRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.liveDot {
+  display: inline-block;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--live);
+  flex-shrink: 0;
+  animation: pulse 1.4s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+
+.metaText {
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  font-family: 'Rajdhani', sans-serif;
+}
+
+.metaDot {
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: var(--border2);
+  flex-shrink: 0;
+  display: inline-block;
+}
+
+.roundLabel {
+  font-size: 10px;
+  color: var(--muted-clr);
+}
+
+.teamsRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.teamSide {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex: 1;
+  min-width: 0;
+}
+
+.teamSideHome {
+  justify-content: flex-end;
+}
+
+.teamName {
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.teamBadge {
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.teamBadgePlaceholder {
+  background: var(--bg3);
+  border: 1px dashed var(--border2);
+}
+
+.scoreBox {
+  flex-shrink: 0;
+  padding: 4px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--bg2);
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted-clr);
+  letter-spacing: 1px;
+}
+
+.scoreBoxResult {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 4px 8px;
+}
+
+.scoreLive {
+  border-color: var(--live);
+  background: var(--live-dim);
+}
+
+.scoreNums {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 1px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.penaltyScore {
+  font-size: 9px;
+  color: var(--muted-clr);
+  margin-top: 1px;
+}
+
+.editBtn {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%);
+}

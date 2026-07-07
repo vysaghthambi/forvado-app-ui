@@ -1,0 +1,273 @@
+@use '@/theme/variables';
+
+.page {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 0;
+}
+
+.breadcrumb {
+  display: none;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--muted-clr);
+
+  @media (min-width: 640px) {
+    display: flex;
+  }
+}
+
+.breadcrumbLink {
+  color: var(--text2);
+  text-decoration: none;
+
+  &:hover {
+    color: var(--text);
+  }
+}
+
+.breadcrumbSep {
+  color: var(--border2);
+}
+
+.breadcrumbCurrent {
+  color: var(--text);
+}
+
+.placeholder {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--r2);
+  padding: 40px 24px;
+  text-align: center;
+}
+
+.placeholderIcon {
+  font-size: 28px;
+  opacity: 0.35;
+  margin-bottom: 10px;
+}
+
+.placeholderTitle {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.placeholderMeta {
+  font-size: 13px;
+  color: var(--muted-clr);
+  margin-top: 10px;
+}
+
+.placeholderNote {
+  font-size: 12px;
+  color: var(--muted-clr);
+  margin-top: 12px;
+}
+
+.lineupGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+
+  @media (min-width: 640px) {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.lineupCard {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--r2);
+  overflow: hidden;
+}
+
+.lineupCardHeader {
+  padding: 13px 16px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.lineupCardTitle {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--text2);
+}
+
+.sideTag {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  color: var(--muted-clr);
+}
+
+.sideDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.sectionLabel {
+  padding: 10px 14px 4px;
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--muted-clr);
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.sectionLabelBorder {
+  border-top: 1px solid var(--border);
+  margin-top: 4px;
+}
+
+.emptyLineup {
+  padding: 20px;
+  text-align: center;
+  font-size: 12px;
+  color: var(--muted-clr);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.th {
+  padding: 7px 12px;
+  text-align: left;
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--muted-clr);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+.thCenter {
+  text-align: center;
+}
+
+.thNum {
+  width: 30px;
+}
+
+.td {
+  padding: 8px 12px;
+  font-size: 12px;
+  color: var(--text);
+  border-bottom: 1px solid var(--border);
+}
+
+.tdMuted {
+  color: var(--muted-clr);
+  font-weight: 600;
+}
+
+.tdCenter {
+  text-align: center;
+}
+
+.playerCell {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.playerDot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.statCell {
+  display: flex;
+  gap: 3px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.statGoal {
+  font-size: 10px;
+  color: var(--green);
+}
+
+.statOwnGoal {
+  font-size: 10px;
+  color: var(--live);
+}
+
+.statAssist {
+  font-size: 10px;
+  color: var(--blue);
+  font-weight: 700;
+}
+
+.statCard {
+  font-size: 11px;
+}
+
+.statSubOff {
+  font-size: 10px;
+  color: var(--muted-clr);
+}
+
+.statSubOn {
+  font-size: 10px;
+  color: var(--green);
+}
+
+.statNone {
+  color: var(--muted-clr);
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px;
+  border-radius: var(--radius);
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  font-size: 11px;
+  color: var(--muted-clr);
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.footerLink {
+  color: var(--text2);
+  text-decoration: none;
+  font-size: 11px;
+
+  &:hover {
+    color: var(--text);
+  }
+}
+
+.notFound {
+  text-align: center;
+  padding: 60px 20px;
+}

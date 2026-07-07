@@ -1,0 +1,57 @@
+@use '@/theme/variables';
+
+.banner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border-radius: var(--radius);
+  border: 1px solid rgba(245, 200, 66, 0.25);
+  background: rgba(245, 200, 66, 0.06);
+}
+
+.bannerIcon {
+  font-size: 16px;
+}
+
+.bannerLabel {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--accent-clr);
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+}
+
+.bannerName {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+  margin-top: 2px;
+}
+
+.card {
+  border-radius: var(--r2);
+  border: 1px solid var(--border);
+  background: var(--card);
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cardHead {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cardTitle {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+}

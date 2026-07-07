@@ -1,0 +1,147 @@
+@use '@/theme/variables';
+
+.card {
+  border-radius: var(--r2);
+  border: 1px solid var(--border);
+  background: var(--card);
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 0;
+}
+
+.cardHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cardTitle {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.memberCount {
+  font-size: 11px;
+  color: var(--muted-clr);
+}
+
+.section {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  transition: var(--tr);
+}
+
+.sectionOver {
+  border-color: var(--accent-clr);
+  background: var(--accent-dim);
+}
+
+.sectionHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sectionTitle {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--muted-clr);
+}
+
+.sectionTitleWarn {
+  color: var(--orange);
+}
+
+.sectionCount {
+  font-size: 11px;
+  color: var(--muted-clr);
+}
+
+.playerRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg2);
+  padding: 5px 8px;
+  cursor: grab;
+  user-select: none;
+
+  &:active {
+    cursor: grabbing;
+  }
+}
+
+.gripIcon {
+  color: var(--muted-clr);
+  flex-shrink: 0;
+  font-size: 16px !important;
+}
+
+.jerseyInput {
+  width: 64px;
+  flex-shrink: 0;
+
+  input {
+    padding: 4px 6px;
+    font-size: 12px;
+  }
+}
+
+.posInput {
+  width: 84px;
+  flex-shrink: 0;
+
+  .MuiSelect-select {
+    padding: 4px 6px;
+    font-size: 12px;
+  }
+}
+
+.playerName {
+  flex: 1;
+  min-width: 0;
+  font-size: 13px;
+  color: var(--text);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.readOnlyJersey {
+  width: 40px;
+  flex-shrink: 0;
+  font-size: 12px;
+  color: var(--muted-clr);
+}
+
+.readOnlyPos {
+  width: 60px;
+  flex-shrink: 0;
+  font-size: 12px;
+  color: var(--muted-clr);
+}
+
+.dropHint {
+  text-align: center;
+  font-size: 11px;
+  font-style: italic;
+  color: var(--muted-clr);
+  padding: 8px 0;
+}

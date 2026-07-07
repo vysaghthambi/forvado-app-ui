@@ -1,0 +1,48 @@
+@use '@/theme/variables';
+
+.page {
+  max-width: 640px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--muted-clr);
+}
+
+.breadcrumbLink {
+  color: var(--muted-clr);
+  text-decoration: none;
+
+  &:hover {
+    color: var(--text);
+  }
+}
+
+.breadcrumbSep {
+  color: var(--border2);
+}
+
+.breadcrumbCurrent {
+  color: var(--text);
+}
+
+.title {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 22px !important;
+  font-weight: 700 !important;
+  color: var(--text);
+  margin: 0;
+}
+
+.subtitle {
+  font-size: 12px !important;
+  color: var(--muted-clr);
+  margin-top: 3px !important;
+}

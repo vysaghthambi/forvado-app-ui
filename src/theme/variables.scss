@@ -1,0 +1,72 @@
+// Forvado design tokens — ported from the Next.js app's globals.css CSS variables.
+// Kept as SCSS variables (compile-time) + CSS custom properties (runtime, for
+// dynamic theming) so .module.scss files can consume either form.
+
+:root {
+  --radius: 8px;
+  --r2: 12px;
+  --r3: 16px;
+
+  --bg0: #09090f;
+  --bg1: #0f1018;
+  --bg2: #141620;
+  --bg3: #1a1d2a;
+
+  --card: #181b28;
+  --card2: #1d2035;
+
+  --border: #232638;
+  --border2: #2d3050;
+  --border3: #383c5a;
+
+  --accent-clr: #f5c842;
+  --accent-dim: rgba(245, 200, 66, 0.12);
+
+  --blue: #3d8eff;
+  --blue-dim: rgba(61, 142, 255, 0.12);
+
+  --green: #2ddb7f;
+  --green-dim: rgba(45, 219, 127, 0.1);
+
+  --live: #ff3f5a;
+  --live-dim: rgba(255, 63, 90, 0.1);
+
+  --orange: #ff6b35;
+  --orange-dim: rgba(255, 107, 53, 0.1);
+
+  --purple: #a855f7;
+  --purple-dim: rgba(168, 85, 247, 0.1);
+
+  --text: #dee1f2;
+  --text2: #9298b8;
+  --muted-clr: #5e6280;
+
+  --shadow: 0 4px 24px rgba(0, 0, 0, 0.5);
+  --tr: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+// SCSS variables for use in .module.scss files (e.g. `@use '@/theme/variables' as v;`)
+$bg0: var(--bg0);
+$bg1: var(--bg1);
+$bg2: var(--bg2);
+$bg3: var(--bg3);
+$card: var(--card);
+$card2: var(--card2);
+$border: var(--border);
+$border2: var(--border2);
+$border3: var(--border3);
+$accent: var(--accent-clr);
+$accent-dim: var(--accent-dim);
+$blue: var(--blue);
+$green: var(--green);
+$live: var(--live);
+$orange: var(--orange);
+$purple: var(--purple);
+$text: var(--text);
+$text2: var(--text2);
+$muted: var(--muted-clr);
+$radius: var(--radius);
+$radius2: var(--r2);
+$radius3: var(--r3);
+$shadow: var(--shadow);
+$transition: var(--tr);

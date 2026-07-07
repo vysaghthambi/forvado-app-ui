@@ -1,0 +1,89 @@
+@use '@/theme/variables';
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sectionLabel {
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: var(--muted-clr);
+  padding: 0 2px;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-radius: var(--r2);
+  border: 1px solid var(--border);
+  background: var(--card);
+  padding: 14px;
+}
+
+.info {
+  flex: 1;
+  min-width: 0;
+}
+
+.name {
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  color: var(--text);
+}
+
+.badges {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 2px;
+}
+
+.posChip {
+  height: 16px !important;
+  font-size: 10px !important;
+  background: var(--bg3) !important;
+  color: var(--text2) !important;
+}
+
+.actions {
+  display: flex;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.rejectBtn {
+  border: 1px solid rgba(255, 63, 90, 0.4) !important;
+  color: var(--live) !important;
+
+  &:hover {
+    background: var(--live-dim) !important;
+  }
+}
+
+.acceptBtn {
+  border: 1px solid var(--border2) !important;
+  background: var(--accent-clr) !important;
+  color: #000 !important;
+
+  &:hover {
+    background: var(--accent-clr) !important;
+    opacity: 0.85;
+  }
+}

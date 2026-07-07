@@ -1,0 +1,106 @@
+@use '@/theme/variables';
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.backBtn {
+  align-self: flex-start;
+  margin-left: -8px !important;
+}
+
+.headerCard {
+  border-radius: var(--r2);
+  border: 1px solid var(--border);
+  background: var(--card);
+  overflow: hidden;
+}
+
+.strip {
+  height: 6px;
+  width: 100%;
+}
+
+.headerBody {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.headerRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.info {
+  flex: 1;
+  min-width: 0;
+}
+
+.nameRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.name {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 20px !important;
+  font-weight: 700 !important;
+  color: var(--text);
+}
+
+.openChip {
+  height: 22px !important;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  background: var(--accent-dim) !important;
+  color: var(--accent-clr) !important;
+}
+
+.meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px !important;
+  color: var(--text2);
+}
+
+.desc {
+  margin-top: 8px !important;
+  font-size: 13px !important;
+  font-style: italic;
+  color: var(--text2);
+}
+
+.actionsRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
+.rosterSection {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sectionLabel {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  color: var(--muted-clr);
+  padding: 0 2px;
+}

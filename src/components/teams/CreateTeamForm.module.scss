@@ -1,0 +1,99 @@
+@use '@/theme/variables';
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.card {
+  border-radius: var(--r2);
+  border: 1px solid var(--border);
+  background: var(--card);
+  overflow: hidden;
+}
+
+.cardHeader {
+  padding: 13px 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.cardHeaderLabel {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--text2);
+}
+
+.cardBody {
+  padding: 16px;
+}
+
+.banner {
+  width: 100%;
+  height: 120px;
+  border-radius: var(--r2);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+}
+
+.bannerContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.bannerCode {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 36px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  line-height: 1;
+}
+
+.bannerName {
+  font-size: 12px;
+  font-weight: 600;
+  opacity: 0.8;
+}
+
+.swatches {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.swatch {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid transparent;
+  flex-shrink: 0;
+  transition: var(--tr);
+  padding: 0;
+
+  &[data-selected='true'] {
+    border-color: #fff;
+    box-shadow: 0 0 0 2px var(--border2);
+    transform: scale(1.1);
+  }
+}
+
+.colourPicker {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 2px solid var(--border2);
+  cursor: pointer;
+  padding: 2px;
+  background: transparent;
+  flex-shrink: 0;
+}
